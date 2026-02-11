@@ -1,2 +1,30 @@
-# Model_Validation-_Overfitting-Control_Hyperparameter-Tuning
-mplementation of model validation and optimization techniques using the California Housing dataset. Includes cross-validation, overfitting detection, Decision Tree tuning with GridSearchCV and model comparison using RMSE and R² 
+# Model Validation Overfitting Control Hyperparameter Tuning
+Objective
+----------
+Implement model validation techniques including cross-validation,
+overfitting detection, and hyperparameter tuning.
+
+Dataset
+---------
+California Housing Dataset
+
+Methods Used
+-------------
+- Train-Test Split
+- Cross Validation
+- GridSearchCV
+- Decision Tree Tuning
+- Model Comparison
+
+Metrics
+--------
+- RMSE
+- R² Score
+
+Results
+--------
+Tuned model showed improved generalization performance.
+
+Tools
+------
+Python, Scikit-learn, Google Colab
